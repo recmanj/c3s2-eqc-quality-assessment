@@ -60,6 +60,57 @@ repos:
     language: python
     types: [jupyter]
     additional_dependencies: [nbformat]
+# Template rules that are new or that some notebooks don't follow yet. They run in the
+# manual stage: on the notebooks a pull request or `make qa` changes, and on all of them
+# in the weekly workflow and `make qa-all`. They only warn for now: remove --warn from a
+# hook to make it fail instead.
+- repo: local
+  hooks:
+  - id: validate-headings-strict
+    name: validate headings (strict, warnings only)
+    entry: python scripts/validate-headings.py
+    args: [--strict, --warn]
+    language: python
+    types: [jupyter]
+    exclude: ^templates/
+    additional_dependencies: [nbformat]
+    require_serial: true # compares titles with every notebook
+    verbose: true # shows the warnings of a passing hook
+    stages: [manual]
+- repo: local
+  hooks:
+  - id: validate-references-strict
+    name: validate references (strict, warnings only)
+    entry: python scripts/validate-references.py
+    args: [--strict, --warn]
+    language: python
+    types: [jupyter]
+    additional_dependencies: [nbformat]
+    verbose: true
+    stages: [manual]
+- repo: local
+  hooks:
+  - id: validate-content
+    name: validate content (warnings only)
+    entry: python scripts/validate-content.py
+    args: [--warn]
+    language: python
+    types: [jupyter]
+    exclude: ^templates/
+    additional_dependencies: [nbformat]
+    verbose: true
+    stages: [manual]
+- repo: local
+  hooks:
+  - id: validate-figures
+    name: validate figures (warnings only)
+    entry: python scripts/validate-figures.py
+    args: [--warn]
+    language: python
+    types: [jupyter]
+    additional_dependencies: [nbformat]
+    verbose: true
+    stages: [manual]
 - repo: https://github.com/executablebooks/mdformat
   rev: 1.0.0
   hooks:
