@@ -16,6 +16,7 @@ PLACEHOLDERS = (
     "(no title/heading)",
     "Here is my figure caption",
     "Production date: DD-MM-YYYY",
+    "Production date: YYYY-MM-DD",
     "Describe what is done in this step/section",
     "Sub-steps or key points listed in bullet below",
     "The list below is just an example",
