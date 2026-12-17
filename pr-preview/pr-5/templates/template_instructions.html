@@ -230,16 +230,7 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../Satellite_ECVs/Atmospheric_Composition/Atmospheric_Composition.html">1.2. Atmospheric Composition</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
 </ul>
 </details></li>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/Cryosphere.html">1.3. Cryosphere</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_derived-gridded-glacier-mass-change_data-completeness_q01.html">1.3.1. Glacier mass change data from satellite and in-situ observations: uncertainty analysis for glaciological and climate change monitoring</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_derived-gridded-glacier-mass-change_trend-assessment_q02.html">1.3.2. Glacier mass change data from satellite and in-situ observations: resolution and coverage for trend analysis</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_insitu-glaciers-extent_uncertainty_q01.html">1.3.3. Utility of the Randolph Glacier Inventory (RGI) for regional and global glacier volume estimates</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_satellite-greenland-ice-sheet-velocity_trend-assessment_q01.html">1.3.4. Ice sheet velocity data from satellite observations: temporal and spatial coverage and data completeness for trend analysis in glaciological applications</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_satellite-greenland-ice-sheet-velocity_uncertainty_q02.html">1.3.5. Ice sheet velocity data from satellite observations: temporal and spatial variability of velocity-related uncertainties for glaciological applications</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_satellite-ice-sheet-elevation-change_consistency-assessment_q02.html">1.3.6. Spatio-temporal data completeness and consistency of remote sensing-derived ice sheet surface elevation changes over Antarctica</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_satellite-ice-sheet-elevation-change_trend-assessment_q01.html">1.3.7. Uncertainty of ice sheet surface elevation change data over Greenland for volume and mass change trend assessments</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_satellite-ice-sheet-mass-balance_trend-assessment_q02.html">1.3.8. Gravimetric mass balance data from satellite observations: utility analysis for mass change monitoring of the ice sheets</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/satellite_satellite-ice-sheet-mass-balance_uncertainty_q01.html">1.3.9. Gravimetric mass changes from satellite data: assessment of resolution and uncertainty of Greenland ice sheet mass changes for glaciological applications</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Satellite_ECVs/Cryosphere/Cryosphere.html">1.3. Cryosphere</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
 </ul>
 </details></li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../Satellite_ECVs/Land_Biosphere/Land_Biosphere.html">1.4. Land Biosphere</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
@@ -292,10 +283,7 @@
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">➡️ Derived Datasets</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../Derived_Datasets/derived.html">7. Quality assessments for Derived Datasets</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../Derived_Datasets/derived_multi-origin-c3s-atlas_consistency_q01.html">7.1. Consistency between the C3S Atlas dataset and its origins: Case study</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../Derived_Datasets/derived_multi-origin-c3s-atlas_consistency_q02.html">7.2. Consistency between the C3S Atlas dataset and its origins: Multiple indicators</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../Derived_Datasets/derived_multi-origin-c3s-atlas_consistency_q03.html">7.3. Consistency between the C3S Atlas dataset and its origins: Multiple origin datasets</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Derived_Datasets/derived.html">7. Quality assessments for Derived Datasets</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
 </ul>
 </details></li>
 </ul>
@@ -419,7 +407,7 @@
       
       
       
-      <li><a href="https://github.com/ecmwf-projects/c3s2-eqc-quality-assessment/blob/c4aa6828f23e435d4b6bcbf04c8c18b6872f5237/templates/template_instructions.md" target="_blank"
+      <li><a href="https://github.com/ecmwf-projects/c3s2-eqc-quality-assessment/blob/e183ff9401fab118bf7d88073c109c033dcbe920/templates/template_instructions.md" target="_blank"
    class="btn btn-sm btn-download-source-button dropdown-item"
    title="Download source file"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -551,30 +539,32 @@
 </div>
 <section id="automatic-checks">
 <h2>Automatic checks<a class="headerlink" href="#automatic-checks" title="Link to this heading">#</a></h2>
-<p>The template is enforced by automatic checks, which run on every pull request. To run them yourself, use <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">qa</span></code>, or for a single notebook:</p>
+<p>Automatic checks run on every pull request. To run them yourself, use <code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">qa</span></code>, or for a single notebook:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>run<span class="w"> </span>pre-commit<span class="w"> </span>run<span class="w"> </span>--hook-stage<span class="w"> </span>manual<span class="w"> </span>--files<span class="w"> </span>path/to/notebook.ipynb
 </pre></div>
 </div>
-<p>Checked on every notebook:</p>
+<p>These checks fail if any notebook breaks them:</p>
 <ul class="simple">
 <li><p>the title is the first line and the only level one heading;</p></li>
-<li><p>the six main sections appear exactly once each, in the order of the template, with no other level two headings;</p></li>
-<li><p>no heading levels are skipped;</p></li>
+<li><p>the six main sections appear exactly once each, with no other level two headings;</p></li>
 <li><p>the title and the main section headings do not start with a number;</p></li>
 <li><p>the quality assessment statement uses the admonition from the template;</p></li>
 <li><p>every <code class="docutils literal notranslate"><span class="pre">###</span></code> heading under ‘Analysis and results’ has a label that is linked from the methodology;</p></li>
-<li><p>each reference number always links to the same URL;</p></li>
-<li><p>no placeholder text or example image from the template is left in;</p></li>
-<li><p>no code cell is saved with an error in its output.</p></li>
+<li><p>each reference number always links to the same URL.</p></li>
 </ul>
-<p>Checked on the notebooks that a pull request adds or changes:</p>
+<p>These checks only warn for now, on the notebooks that a pull request adds or changes:</p>
 <ul class="simple">
+<li><p>the six main sections are in the order of the template;</p></li>
+<li><p>no heading levels are skipped;</p></li>
 <li><p>the production date line;</p></li>
 <li><p>the question is written as bold bullet points;</p></li>
 <li><p>the title is not used by another notebook;</p></li>
+<li><p>no placeholder text or example image from the template is left in;</p></li>
+<li><p>no code cell is saved with an error in its output;</p></li>
 <li><p>every <code class="docutils literal notranslate"><span class="pre">{figure}</span></code> has a caption, and sets either its height or its width, not both;</p></li>
 <li><p>every numbered reference cited in the text is listed under ‘References’.</p></li>
 </ul>
+<p>On a pull request, the warnings are shown as annotations of the <code class="docutils literal notranslate"><span class="pre">qa</span></code> check. Please fix them: they will become errors in the future.</p>
 <p>Not checked automatically: the length of the title and whether a key figure is included.</p>
 </section>
 <section id="assessment-title-no-icons">
